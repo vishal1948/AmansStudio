@@ -1,0 +1,76 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="impactTitle">
+  <title id="impactTitle">Children shaping clay together on a potter's wheel</title>
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6EFE4"/>
+      <stop offset="100%" stop-color="#EEE2CC"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#skyGrad)"/>
+
+  <!-- back wall + shelf with pots -->
+  <rect x="0" y="0" width="800" height="330" fill="#EFE3CC"/>
+  <rect x="40" y="270" width="720" height="14" fill="#C7A97B"/>
+  <g fill="#B5563C" opacity="0.85">
+    <ellipse cx="100" cy="262" rx="24" ry="12"/>
+    <rect x="76" y="224" width="48" height="42" rx="10"/>
+    <ellipse cx="700" cy="262" rx="22" ry="12"/>
+    <rect x="678" y="228" width="44" height="38" rx="9"/>
+  </g>
+
+  <!-- floor -->
+  <rect x="0" y="330" width="800" height="270" fill="#E4D3B4"/>
+
+  <!-- low round work table -->
+  <ellipse cx="400" cy="430" rx="180" ry="34" fill="#8C6A4C"/>
+  <ellipse cx="400" cy="418" rx="180" ry="34" fill="#A47E58"/>
+  <rect x="290" y="418" width="20" height="140" fill="#6E4F36"/>
+  <rect x="490" y="418" width="20" height="140" fill="#6E4F36"/>
+
+  <!-- potter's wheel on table -->
+  <ellipse cx="400" cy="408" rx="78" ry="17" fill="#4A3428"/>
+  <ellipse cx="400" cy="400" rx="66" ry="14" fill="#6E4F36"/>
+
+  <!-- clay pot forming -->
+  <path d="M368,398 C368,368 432,368 432,398 C432,376 414,352 400,348 C386,352 368,376 368,398 Z"
+        fill="#B5563C" stroke="#7A3B27" stroke-width="2"/>
+  <path d="M378,388 Q400,398 422,388" fill="none" stroke="#8C3F2A" stroke-width="2" opacity="0.6"/>
+
+  <!-- CHILD LEFT: seated on stool, arms reaching to wheel -->
+  <g>
+    <ellipse cx="255" cy="560" rx="30" ry="8" fill="#4A3428" opacity="0.15"/>
+    <rect x="215" y="500" width="70" height="16" rx="6" fill="#6E4F36"/>
+    <!-- torso -->
+    <rect x="228" y="440" width="54" height="66" rx="18" fill="#D9A441"/>
+    <!-- head -->
+    <circle cx="255" cy="420" r="24" fill="#8C5A3C"/>
+    <path d="M231,412 Q255,388 279,412 Q279,396 255,392 Q231,396 231,412 Z" fill="#2B2420"/>
+    <!-- arm reaching to wheel -->
+    <path d="M276,452 Q320,420 358,404" fill="none" stroke="#D9A441" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="362" cy="401" r="10" fill="#F0C9A0"/>
+  </g>
+
+  <!-- CHILD RIGHT: seated on stool, arms reaching to wheel -->
+  <g>
+    <ellipse cx="545" cy="560" rx="30" ry="8" fill="#4A3428" opacity="0.15"/>
+    <rect x="515" y="500" width="70" height="16" rx="6" fill="#6E4F36"/>
+    <rect x="518" y="440" width="54" height="66" rx="18" fill="#7C8B6F"/>
+    <circle cx="545" cy="420" r="24" fill="#7A4A30"/>
+    <path d="M521,412 Q545,388 569,412 Q569,396 545,392 Q521,396 521,412 Z" fill="#2B2420"/>
+    <path d="M524,452 Q480,420 442,404" fill="none" stroke="#7C8B6F" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="438" cy="401" r="10" fill="#F0C9A0"/>
+  </g>
+
+  <!-- gentle motion lines above wheel -->
+  <g stroke="#B5563C" stroke-width="3" fill="none" opacity="0.45" stroke-linecap="round">
+    <path d="M355,360 A50,50 0 0 1 400,335"/>
+    <path d="M445,360 A50,50 0 0 0 400,335"/>
+  </g>
+
+  <!-- scattered clay dust -->
+  <g fill="#B5563C" opacity="0.35">
+    <circle cx="330" cy="450" r="3"/>
+    <circle cx="470" cy="446" r="3"/>
+    <circle cx="400" cy="330" r="3"/>
+  </g>
+</svg>

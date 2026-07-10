@@ -1,0 +1,43 @@
+<svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="ownerTitle">
+  <title id="ownerTitle">Portrait illustration of the studio's founder at the wheel</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D9A441"/>
+      <stop offset="100%" stop-color="#B5563C"/>
+    </linearGradient>
+  </defs>
+  <circle cx="250" cy="250" r="240" fill="url(#bgGrad)"/>
+  <circle cx="250" cy="250" r="240" fill="none" stroke="#4A3428" stroke-width="6" opacity="0.15"/>
+
+  <!-- shoulders -->
+  <path d="M110,430 Q250,340 390,430 L390,500 L110,500 Z" fill="#4A3428"/>
+  <path d="M140,430 Q250,365 360,430 L360,500 L140,500 Z" fill="#2B2420"/>
+
+  <!-- neck -->
+  <rect x="222" y="300" width="56" height="60" rx="18" fill="#8C5A3C"/>
+
+  <!-- head -->
+  <ellipse cx="250" cy="248" rx="86" ry="94" fill="#9A6640"/>
+
+  <!-- hair -->
+  <path d="M164,230 Q160,140 250,132 Q340,140 336,230 Q336,190 250,180 Q164,190 164,230 Z" fill="#2B2420"/>
+  <path d="M164,225 Q158,270 176,300" fill="none" stroke="#2B2420" stroke-width="16" stroke-linecap="round"/>
+  <path d="M336,225 Q342,270 324,300" fill="none" stroke="#2B2420" stroke-width="16" stroke-linecap="round"/>
+
+  <!-- beard -->
+  <path d="M186,260 Q186,330 250,336 Q314,330 314,260 Q314,300 250,306 Q186,300 186,260 Z" fill="#3B2A20"/>
+
+  <!-- features -->
+  <ellipse cx="214" cy="240" rx="7" ry="9" fill="#2B2420"/>
+  <ellipse cx="286" cy="240" rx="7" ry="9" fill="#2B2420"/>
+  <path d="M204,224 Q214,216 226,222" fill="none" stroke="#2B2420" stroke-width="4" stroke-linecap="round"/>
+  <path d="M274,222 Q286,216 296,224" fill="none" stroke="#2B2420" stroke-width="4" stroke-linecap="round"/>
+  <path d="M244,250 Q250,268 240,274" fill="none" stroke="#6E432A" stroke-width="4" stroke-linecap="round"/>
+  <path d="M226,290 Q250,304 274,290" fill="none" stroke="#2B2420" stroke-width="5" stroke-linecap="round" fill-opacity="0"/>
+
+  <!-- clay smudge on cheek, a small human detail -->
+  <circle cx="292" cy="262" r="7" fill="#B5563C" opacity="0.6"/>
+
+  <!-- decorative rim ring, echoes a thrown pot -->
+  <circle cx="250" cy="250" r="220" fill="none" stroke="#F6EFE4" stroke-width="3" opacity="0.35" stroke-dasharray="2 10"/>
+</svg>
