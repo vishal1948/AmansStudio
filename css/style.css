@@ -205,16 +205,17 @@ p { margin: 0 0 16px; }
 }
 
 /* Vertical top-down view of the potter's wheel */
-.wheel-spin {
-  animation: spinWheel 8s linear infinite;
+.wheel-spin,
+.clay-pot-group {
+  animation: spinWheel 4s linear infinite;
   transform-origin: 200px 200px;
   will-change: transform;
 }
 
 /* The clay pot group stays fixed (doesn't spin) */
-.clay-pot-group {
+/* .clay-pot-group {
   animation: none;
-}
+} */
 
 @keyframes spinWheel {
   from { transform: rotate(0deg); }
@@ -442,7 +443,7 @@ h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); }
   .story-copy { order: 2; }
   .story-image { order: 1; }
 
-  .product-grid { grid-template-columns: repeat(2, 1fr); }
+  .product-grid { grid-template-columns:  1fr; }
 
   .footer-inner { grid-template-columns: 1fr 1fr; }
   .footer-brand { grid-column: 1 / -1; }
@@ -478,7 +479,7 @@ h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); }
   .hero { padding: 48px 0 40px; }
   .impact, .story { padding: 52px 0; }
   .products { padding: 56px 0 64px; }
-  .product-grid { grid-template-columns: 1fr 1fr; gap: 16px; }
+  .product-grid { grid-template-columns:  1fr; gap: 16px; }
   .product-card { padding: 12px 12px 16px; }
   .footer-inner { grid-template-columns: 1fr; text-align: left; }
 }
